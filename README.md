@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Gustavo Orsini</h1>
 
 <p align="center">
-  Suporte Técnico de TI · Automação com PowerShell e C# · Guarulhos, SP
+  Suporte Técnico de TI · Microsoft 365 e Intune · Guarulhos, SP
 </p>
 
 <p align="center">
